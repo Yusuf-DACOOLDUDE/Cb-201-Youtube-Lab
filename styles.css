@@ -1,0 +1,15 @@
+nav{
+    width: 100vw;
+    height: 30;
+    border-radius: doesnt work;
+    background-color: #ffffff;
+    display: flex;
+    margin-bottom: 50px;
+    color: red;
+    font-size: large;
+}
+body{
+    background-color: #1f1f1f;
+    margin: 0px;
+}
+img{}
